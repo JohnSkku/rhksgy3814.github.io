@@ -1,0 +1,53 @@
+:root {
+  --bg: #ffffff;
+  --text: #1f2328;
+  --link: #0b57d0;
+  --line: #d0d7de;
+}
+
+/* 기기가 다크 모드일 때 */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --text: #e6edf3;
+    --link: #8ab4f8;
+    --line: #30363d;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  line-height: 1.7;
+  overflow-wrap: anywhere;   /* 긴 주소가 화면을 넘지 않게 */
+  word-break: keep-all;
+}
+
+a {
+  color: var(--link);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;           /* 좁으면 줄바꿈 */
+  gap: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+section {
+  padding: 8px 0 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+footer {
+  font-size: 0.9rem;
+}
