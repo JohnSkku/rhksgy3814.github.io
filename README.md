@@ -21,8 +21,6 @@ cd rhksgy3814.github.io
 python3 -m http.server 8000
 ```
 
-브라우저에서 http://localhost:8000 에 접속합니다. 종료할 때는 `Ctrl+C`를 누릅니다.
-
 ## 수정 방법
 
 - 내용은 `index.html`, 디자인은 `style.css`에서 수정합니다.
